@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santiago - Estudio de Arquitectura</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1 class="logo">SANTIAGO</h1>
+            <nav>
+                <a href="#servicios">Servicios</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Transformamos espacios, creamos experiencias</h2>
+            <p>Estudio de arquitectura especializado en proyectos residenciales y comerciales</p>
+        </div>
+    </section>
+
+    <!-- Servicios Section -->
+    <section id="servicios" class="servicios">
+        <div class="container">
+            <h2>Nuestros Servicios</h2>
+            <p class="subtitle">Selecciona el tipo de proyecto que necesitas</p>
+            
+            <div class="servicios-grid">
+                <div class="servicio-card" data-servicio="nuevo">
+                    <div class="servicio-icon">🏗️</div>
+                    <h3>Proyecto Nuevo</h3>
+                    <p>Diseño desde cero</p>
+                </div>
+
+                <div class="servicio-card" data-servicio="refaccion">
+                    <div class="servicio-icon">🔨</div>
+                    <h3>Refacción</h3>
+                    <p>Reparación y actualización</p>
+                </div>
+
+                <div class="servicio-card" data-servicio="remodelacion">
+                    <div class="servicio-icon">✨</div>
+                    <h3>Remodelación</h3>
+                    <p>Transformación completa</p>
+                </div>
+            </div>
+
+            <!-- Detalles de Servicios (Expandibles) -->
+            <div id="servicio-detalle" class="servicio-detalle">
+                <!-- Proyecto Nuevo -->
+                <div class="detalle-content" id="detalle-nuevo">
+                    <button class="close-btn">&times;</button>
+                    <h3>Proyecto Nuevo</h3>
+                    <div class="detalle-grid">
+                        <div>
+                            <h4>Descripción del Servicio</h4>
+                            <p>Diseñamos tu proyecto desde cero, considerando cada detalle para crear espacios funcionales y estéticamente impecables. Desde la conceptualización hasta la documentación técnica completa.</p>
+                        </div>
+                        <div>
+                            <h4>Proceso de Trabajo</h4>
+                            <ul>
+                                <li>Reunión inicial y relevamiento de necesidades</li>
+                                <li>Anteproyecto y presentación de propuestas</li>
+                                <li>Desarrollo de proyecto ejecutivo</li>
+                                <li>Documentación técnica y trámites</li>
+                                <li>Dirección de obra (opcional)</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>Tiempo Estimado</h4>
+                            <p>Entre 2 y 4 meses, dependiendo de la complejidad del proyecto.</p>
+                        </div>
+                        <div>
+                            <h4>Incluye</h4>
+                            <ul>
+                                <li>Planos arquitectónicos completos</li>
+                                <li>Renders 3D fotorrealistas</li>
+                                <li>Planillas de carpintería y detalles</li>
+                                <li>Cómputo métrico básico</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Refacción -->
+                <div class="detalle-content" id="detalle-refaccion">
+                    <button class="close-btn">&times;</button>
+                    <h3>Refacción</h3>
+                    <div class="detalle-grid">
+                        <div>
+                            <h4>Descripción del Servicio</h4>
+                            <p>Reparamos y actualizamos espacios existentes, resolviendo problemas estructurales, de instalaciones o estéticos. Devolvemos la funcionalidad óptima a tu inmueble.</p>
+                        </div>
+                        <div>
+                            <h4>Proceso de Trabajo</h4>
+                            <ul>
+                                <li>Inspección y diagnóstico del estado actual</li>
+                                <li>Informe técnico y propuesta de intervención</li>
+                                <li>Documentación de obras necesarias</li>
+                                <li>Coordinación con profesionales especialistas</li>
+                                <li>Supervisión de trabajos</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>Tiempo Estimado</h4>
+                            <p>Entre 1 y 3 meses, según el alcance de las refacciones.</p>
+                        </div>
+                        <div>
+                            <h4>Casos de Ejemplo</h4>
+                            <ul>
+                                <li>Reparación de humedades y filtraciones</li>
+                                <li>Actualización de instalaciones eléctricas</li>
+                                <li>Refuerzo estructural</li>
+                                <li>Mejora de accesibilidad</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Remodelación -->
+                <div class="detalle-content" id="detalle-remodelacion">
+                    <button class="close-btn">&times;</button>
+                    <h3>Remodelación</h3>
+                    <div class="detalle-grid">
+                        <div>
+                            <h4>Descripción del Servicio</h4>
+                            <p>Transformamos completamente tus espacios existentes, redistribuyendo ambientes, actualizando terminaciones y modernizando funcionalidades. Dale una nueva vida a tu propiedad.</p>
+                        </div>
+                        <div>
+                            <h4>Proceso de Trabajo</h4>
+                            <ul>
+                                <li>Relevamiento del estado actual</li>
+                                <li>Diseño de nueva distribución y propuesta estética</li>
+                                <li>Selección de materiales y terminaciones</li>
+                                <li>Proyecto ejecutivo de remodelación</li>
+                                <li>Dirección y coordinación de obra</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>Tiempo Estimado</h4>
+                            <p>Entre 3 y 6 meses, dependiendo de la magnitud del proyecto.</p>
+                        </div>
+                        <div>
+                            <h4>Incluye</h4>
+                            <ul>
+                                <li>Rediseño completo de espacios</li>
+                                <li>Renders 3D del resultado final</li>
+                                <li>Especificaciones técnicas detalladas</li>
+                                <li>Coordinación con contratistas</li>
+                                <li>Seguimiento de obra semanal</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería de Proyectos -->
+    <section id="proyectos" class="proyectos">
+        <div class="container">
+            <h2>Proyectos Destacados</h2>
+            <div class="galeria">
+                <div class="proyecto-item">
+                    <img src="1.jpg" alt="Proyecto 1">
+                    <div class="proyecto-overlay">
+                        <h4>Proyecto Residencial</h4>
+                    </div>
+                </div>
+                <div class="proyecto-item">
+                    <img src="Image1.jpg" alt="Proyecto 2">
+                    <div class="proyecto-overlay">
+                        <h4>Remodelación Moderna</h4>
+                    </div>
+                </div>
+                <div class="proyecto-item">
+                    <img src="Image2.jpg" alt="Proyecto 3">
+                    <div class="proyecto-overlay">
+                        <h4>Diseño Contemporáneo</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <h2>Contacto</h2>
+            <div class="contacto-grid">
+                <div class="contacto-info">
+                    <h3>Hablemos de tu proyecto</h3>
+                    <p>Estamos listos para escuchar tus ideas y convertirlas en realidad.</p>
+                    
+                    <div class="contacto-item">
+                        <span class="icon">📧</span>
+                        <div>
+                            <strong>Email</strong>
+                            <p><a href="mailto:santiagio@losiento.com">santiagio@losiento.com</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contacto-item">
+                        <span class="icon">📱</span>
+                        <div>
+                            <strong>Teléfono</strong>
+                            <p><a href="tel:03815443367">0381 544 3367</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contacto-item">
+                        <span class="icon">💼</span>
+                        <div>
+                            <strong>LinkedIn</strong>
+                            <p><a href="https://linkedin.com/in/santiago" target="_blank">santiago\linkedin</a></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contacto-form">
+                    <form id="contactForm">
+                        <input type="text" name="nombre" placeholder="Nombre" required>
+                        <input type="email" name="email" placeholder="Email" required>
+                        <input type="tel" name="telefono" placeholder="Teléfono">
+                        <select name="servicio" required>
+                            <option value="">Tipo de servicio</option>
+                            <option value="nuevo">Proyecto Nuevo</option>
+                            <option value="refaccion">Refacción</option>
+                            <option value="remodelacion">Remodelación</option>
+                        </select>
+                        <textarea name="mensaje" placeholder="Contanos sobre tu proyecto" rows="4" required></textarea>
+                        <button type="submit" class="btn-submit">Enviar Consulta</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Santiago - Estudio de Arquitectura. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
